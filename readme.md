@@ -32,6 +32,7 @@ Be more thoughtful with your time.
 - [Weekly Planner Template](https://docs.google.com/document/d/15ICuJOQh4TJAgQfCyq7mq4xQJOH-p6Omq3kPvV3hDiw/edit#) - Free planning template for defining and execute
 - [Todoist](http://todoist.com) - Todo manager with re-occuring todos [freemium].
 - [List item](http://example.com)
+- [Orkas](https://orkas.ai/?source=gh_kevinco) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 
 
 ## Contribute
