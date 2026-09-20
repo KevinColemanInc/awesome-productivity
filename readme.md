@@ -31,7 +31,7 @@ Be more thoughtful with your time.
 
 - [Weekly Planner Template](https://docs.google.com/document/d/15ICuJOQh4TJAgQfCyq7mq4xQJOH-p6Omq3kPvV3hDiw/edit#) - Free planning template for defining and execute
 - [Todoist](http://todoist.com) - Todo manager with re-occuring todos [freemium].
-- [List item](http://example.com)
+- [Client Close Kit](https://darweesh128-cmd.github.io/client-close-kit/) - Free browser freelancer tools: invoice, NDA outline, SOW, timesheet (MIT).
 
 
 ## Contribute
