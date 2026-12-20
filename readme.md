@@ -32,6 +32,7 @@ Be more thoughtful with your time.
 - [Weekly Planner Template](https://docs.google.com/document/d/15ICuJOQh4TJAgQfCyq7mq4xQJOH-p6Omq3kPvV3hDiw/edit#) - Free planning template for defining and execute
 - [Todoist](http://todoist.com) - Todo manager with re-occuring todos [freemium].
 - [List item](http://example.com)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 ## Contribute
