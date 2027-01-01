@@ -32,6 +32,7 @@ Be more thoughtful with your time.
 - [Weekly Planner Template](https://docs.google.com/document/d/15ICuJOQh4TJAgQfCyq7mq4xQJOH-p6Omq3kPvV3hDiw/edit#) - Free planning template for defining and execute
 - [Todoist](http://todoist.com) - Todo manager with re-occuring todos [freemium].
 - [List item](http://example.com)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 
 ## Contribute
